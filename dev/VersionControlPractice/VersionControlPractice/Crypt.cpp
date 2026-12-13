@@ -3,5 +3,6 @@
 
 void Crypt::DisplayMessage() // Declaration for .h file
 {
-	std::cout << "WARNING: Unauthorized souls detected!\n"; 
+	std::cout << "WARNING: Unauthorized souls detected!\n";
+	std::count <<  "The crypt keeper has awakened!\n";
 }
